@@ -1,0 +1,997 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Collections &amp; Payment Assistance | Professional Institute of Beauty</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Institute of Beauty has partnered with Recuvery, our official collections partner, to provide convenient and efficient management of outstanding balances. Contact Recuvery at billing@recuvery.com or (833) 904-7001.">
+    <meta name="keywords" content="Professional Institute of Beauty collections, Recuvery, PiB payment assistance, student account, outstanding balance, El Monte beauty school, cosmetology school payment, billing, repayment options">
+    <meta name="author" content="Professional Institute of Beauty">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="googlebot" content="index, follow">
+    <meta name="language" content="English">
+    
+    <meta name="geo.region" content="US-CA">
+    <meta name="geo.placename" content="El Monte">
+    <meta name="geo.position" content="34.0686;-118.0276">
+    <meta name="ICBM" content="34.0686, -118.0276">
+    <meta name="geo.country" content="US">
+    <meta name="city" content="El Monte">
+    <meta name="state" content="California">
+    <meta name="zipcode" content="91731">
+    
+    <meta property="og:title" content="Collections &amp; Payment Assistance | Professional Institute of Beauty">
+    <meta property="og:description" content="PiB has partnered with Recuvery, our official collections partner, to help students manage outstanding balances. Contact Recuvery at billing@recuvery.com or (833) 904-7001.">
+    <meta property="og:image" content="https://www.pib.edu/img/pib9.jpeg">
+    <meta property="og:url" content="https://www.pib.edu/recuvery.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:site_name" content="Professional Institute of Beauty">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Collections &amp; Payment Assistance | PiB">
+    <meta name="twitter:description" content="PiB has partnered with Recuvery, our official collections partner. Contact Recuvery at billing@recuvery.com or (833) 904-7001.">
+    <meta name="twitter:image" content="https://www.pib.edu/img/pib9.jpeg">
+    
+    <link rel="canonical" href="https://www.pib.edu/recuvery.html">
+    <link rel="alternate" hreflang="en" href="https://www.pib.edu/recuvery.html">
+    <link rel="alternate" hreflang="es" href="https://www.pib.edu/recuvery-spanish.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.pib.edu/recuvery.html">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Collections & Payment Assistance",
+      "url": "https://www.pib.edu/recuvery.html",
+      "description": "Professional Institute of Beauty has partnered with Recuvery, our official collections partner, to provide convenient management of outstanding balances.",
+      "isPartOf": {
+        "@type": "EducationalOrganization",
+        "name": "Professional Institute of Beauty",
+        "url": "https://www.pib.edu",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "10801 Main Street",
+          "addressLocality": "El Monte",
+          "addressRegion": "CA",
+          "postalCode": "91731",
+          "addressCountry": "US"
+        },
+        "telephone": "+16264439404",
+        "email": "pib@pib.edu"
+      }
+    }
+    </script>
+
+    <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="css/themify-icons.css" rel="stylesheet" type="text/css">
+    <link href="css/bootstrap.css" rel="stylesheet" type="text/css">
+    <link href="css/flexslider.css" rel="stylesheet" type="text/css">
+    <link href="css/theme-navy.css" rel="stylesheet" type="text/css">
+    <link href="css/custom.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Lato:300,400%7CRaleway:100,400,300,500,600,700%7COpen+Sans:400,500,600" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,300,400,600,700" rel="stylesheet" type="text/css">
+    <link href="css/font-montserrat.css" rel="stylesheet" type="text/css">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5T2LX08R87"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-5T2LX08R87');
+    </script>
+    
+    <style>
+        /* STICKY NAV */
+        .nav-container {
+            position: -webkit-sticky;
+            position: sticky;
+            top: 0;
+            z-index: 2000;
+            background: #252525;
+        }
+        
+        .header-three-column {
+            display: flex !important;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 12px;
+            flex-wrap: nowrap;
+            gap: 8px;
+            min-height: 60px;
+        }
+        
+        .header-left { flex: 0 0 auto; display: flex; align-items: center; justify-content: flex-start; }
+        .header-center { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; min-width: 0; overflow: hidden; }
+        .header-center img { max-height: 32px; width: auto; flex-shrink: 0; }
+        .header-right { flex: 0 0 auto; display: flex; align-items: center; justify-content: flex-end; gap: 6px; }
+        
+        .brand-text-header {
+            color: #ffffff;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0.3px;
+            text-transform: uppercase;
+            line-height: 1.2;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .mobile-toggle { cursor: pointer; padding: 6px; display: flex !important; align-items: center; justify-content: center; }
+        .mobile-toggle i { font-size: 24px; color: white; display: block; }
+        
+        .btn-apply-header, .btn-espanol-header {
+            padding: 6px 12px !important;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            font-size: 12px;
+            white-space: nowrap;
+            line-height: 1 !important;
+            height: auto !important;
+            min-height: 32px;
+        }
+        .btn-apply-header { background: #2e7d32; color: white !important; }
+        .btn-espanol-header { background: #b22234; color: white !important; }
+        
+        .nav-menu-container {
+            background: #1a1a1a;
+            padding: 0;
+            border-top: 1px solid #333;
+            position: absolute;
+            width: 100%;
+            left: 0;
+            top: 100%;
+            z-index: 2000;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            max-height: 80vh;
+            overflow-y: auto;
+            -webkit-overflow-scrolling: touch;
+        }
+        .nav-menu { list-style: none; margin: 0 auto; padding: 0; max-width: 1200px; }
+        .nav-menu li { margin: 0; border-bottom: 1px solid #2a2a2a; list-style: none; }
+        .nav-menu li a { color: white !important; text-decoration: none; display: block; padding: 8px 20px; font-size: 13px; letter-spacing: 0.3px; transition: background 0.2s; }
+        .nav-menu li a:visited { color: white !important; }
+        .nav-menu li a.dropdown-apply-link,
+        .nav-menu li a.dropdown-apply-link:visited { color: #4caf50 !important; }
+        .nav-menu li a.dropdown-espanol-link,
+        .nav-menu li a.dropdown-espanol-link:visited { color: #ff6b6b !important; }
+        .nav-menu .has-dropdown .dropdown-menu li a,
+        .nav-menu .has-dropdown .dropdown-menu li a:visited { color: #ccc !important; }
+        .nav-menu .has-dropdown .dropdown-menu li a:hover { color: white !important; }
+        .nav-menu li a:hover { background: #2a2a2a; }
+        .nav-menu .has-dropdown .dropdown-menu { list-style: none; padding-left: 20px; margin: 0; background: #222; display: none; position: relative; width: 100%; }
+        .nav-menu .has-dropdown.open .dropdown-menu { display: block; }
+        .nav-menu .has-dropdown .dropdown-menu li { border-bottom: 1px solid #333; }
+        .nav-menu .has-dropdown .dropdown-menu li a { padding: 6px 20px 6px 30px !important; font-size: 12px !important; }
+        .dropdown-toggle { display: flex; justify-content: space-between; align-items: center; padding: 8px 20px !important; font-size: 13px !important; }
+        .dropdown-toggle:after { content: "▼"; font-size: 10px; margin-left: 8px; opacity: 0.7; display: inline-block; }
+        .dropdown-apply-link { color: #4caf50 !important; font-weight: bold; font-size: 14px !important; }
+        .dropdown-espanol-link { color: #ff6b6b !important; font-weight: bold; font-size: 14px !important; }
+        .nav-menu-container::-webkit-scrollbar { width: 4px; }
+        .nav-menu-container::-webkit-scrollbar-track { background: #1a1a1a; }
+        .nav-menu-container::-webkit-scrollbar-thumb { background: #b83b5e; border-radius: 4px; }
+        
+        .social-list li a { transition: transform 0.2s; display: inline-block; }
+        .social-list li a:hover { transform: scale(1.1); }
+        
+        .footer-dropdown { margin-bottom: 15px; }
+        .footer-dropdown-toggle { cursor: pointer; display: flex; justify-content: space-between; align-items: center; padding: 5px 0; border-bottom: 1px solid #444; color: #ccc; }
+        .footer-dropdown-menu { display: none; padding-top: 10px; list-style: none; }
+        .footer-dropdown.active .footer-dropdown-menu { display: block; }
+        .footer-dropdown-menu li a { color: #ccc; text-decoration: none; display: block; padding: 5px 0; font-size: 13px; }
+        .footer-dropdown-menu li a:hover { color: white; }
+        
+        body, p, li { font-size: 18px; line-height: 1.6; text-align: justify; }
+        .lead { font-size: 20px; line-height: 1.6; }
+        h1 { font-size: 48px; text-align: center; }
+        h2 { font-size: 36px; text-align: center; margin-bottom: 25px; }
+        h3 { font-size: 32px; text-align: center; margin-bottom: 20px; }
+        h4 { font-size: 22px; }
+        
+        section { padding: 40px 0; }
+        .bg-secondary { padding: 40px 0; }
+        
+        /* ===== RECUVERY PAGE-SPECIFIC STYLES ===== */
+        .recuvery-hero {
+            position: relative;
+            min-height: 340px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), url('img/PIB2.jpeg');
+            background-size: cover;
+            background-position: center 25%;
+            background-repeat: no-repeat;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        .recuvery-hero h1 { color: #fff; text-shadow: 0 2px 12px rgba(0,0,0,0.5); margin-bottom: 12px; }
+        .recuvery-hero p { color: #fff; text-shadow: 0 1px 6px rgba(0,0,0,0.5); font-size: 20px; text-align: center; margin: 0; }
+        
+        /* Recuvery logo directly BELOW the hero */
+        .recuvery-logo-below-hero {
+            text-align: center;
+            padding: 30px 20px 0;
+            background: #fff;
+        }
+        .recuvery-logo-below-hero a.recuvery-logo-link {
+            display: inline-block;
+            transition: transform 0.2s ease, opacity 0.2s ease;
+        }
+        .recuvery-logo-below-hero a.recuvery-logo-link:hover {
+            transform: translateY(-2px);
+            opacity: 0.9;
+        }
+        .recuvery-logo-below-hero img {
+            max-width: 320px;
+            width: 100%;
+            height: auto;
+            display: inline-block;
+        }
+        
+        /* Recuvery logo banner in partner section */
+        .recuvery-logo-banner-link {
+            display: block;
+            text-align: center;
+            transition: transform 0.2s ease;
+        }
+        .recuvery-logo-banner-link:hover {
+            transform: translateY(-3px);
+        }
+        .recuvery-logo-banner {
+            max-width: 420px;
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+        }
+        
+        /* ===== VISIT RECUVERY BUTTON ===== */
+        .btn-recuvery {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: linear-gradient(135deg, #38bdf8 0%, #a78bfa 100%);
+            color: #0f172a !important;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            font-size: 16px;
+            letter-spacing: 0.5px;
+            padding: 14px 34px;
+            border-radius: 50px;
+            text-decoration: none !important;
+            box-shadow: 0 6px 20px rgba(56,189,248,0.35);
+            transition: all 0.2s ease;
+            margin-top: 22px;
+        }
+        .btn-recuvery:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 26px rgba(56,189,248,0.5);
+            color: #0f172a !important;
+        }
+        .btn-recuvery i {
+            font-size: 18px;
+        }
+        
+        /* ===== RECUVERY CONTACT CARDS ===== */
+        .recuvery-contact-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 30px 24px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            height: 100%;
+        }
+        .recuvery-contact-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 26px rgba(184,59,94,0.18);
+        }
+        
+        /* Clickable icon link (circle with icon inside) */
+        .recuvery-contact-card .rc-icon-link {
+            display: inline-flex;
+            text-decoration: none !important;
+            margin-bottom: 16px;
+            transition: transform 0.2s ease;
+        }
+        .recuvery-contact-card .rc-icon-link:hover {
+            transform: scale(1.1);
+        }
+        .recuvery-contact-card .rc-icon {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #b83b5e, #7a1f3d);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(184,59,94,0.3);
+            transition: box-shadow 0.2s ease;
+        }
+        .recuvery-contact-card .rc-icon-link:hover .rc-icon {
+            box-shadow: 0 6px 18px rgba(184,59,94,0.5);
+        }
+        .recuvery-contact-card .rc-icon i { font-size: 28px; color: #fff; }
+        .recuvery-contact-card h4 { margin: 6px 0 10px; font-size: 20px; color: #1a1a1a; }
+        
+        /* Text link inside card */
+        .recuvery-contact-card .rc-value-link {
+            color: #b83b5e;
+            font-weight: 600;
+            font-size: 18px;
+            word-break: break-word;
+            display: inline-block;
+            text-decoration: none;
+        }
+        .recuvery-contact-card .rc-value-link:hover {
+            text-decoration: underline;
+        }
+        
+        .recuvery-note {
+            background: #fdf2f5;
+            border-left: 4px solid #b83b5e;
+            padding: 20px 24px;
+            border-radius: 8px;
+            margin-top: 30px;
+        }
+        .recuvery-note p { margin: 0; text-align: left; }
+        
+        .recuvery-pib-block {
+            text-align: center;
+            padding: 30px 20px;
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.05);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .recuvery-pib-block h4 { margin-bottom: 10px; }
+        .recuvery-pib-block p { text-align: center; margin-bottom: 6px; }
+        .recuvery-pib-block a { color: #b83b5e; font-weight: 600; text-decoration: none; }
+        .recuvery-pib-block a:hover { text-decoration: underline; }
+        
+        /* Button centering */
+        .btn, .btn-lg, .btn-filled { display: inline-flex !important; align-items: center !important; justify-content: center !important; line-height: 1.2 !important; vertical-align: middle !important; }
+        
+        .footer-address-link { color: #fff !important; text-decoration: none !important; border-bottom: 1px dotted #888; padding: 10px 0 !important; display: inline-block !important; line-height: 1.4; }
+        
+        /* FLOATING CONTACT BUTTON */
+        .pib-contact-container { position: fixed; bottom: 20px; right: 20px; z-index: 9999; }
+        .pib-overlay { position: fixed; inset: 0; background: transparent; display: none; z-index: 9998; }
+        .pib-overlay.active { display: block; }
+        .pib-contact-menu {
+            position: absolute; bottom: 105px; right: 0;
+            display: flex; flex-direction: column; gap: 10px;
+            opacity: 0; visibility: hidden; transform: translateY(15px) scale(0.95);
+            transition: 0.25s ease;
+        }
+        .pib-contact-menu.open { opacity: 1; visibility: visible; transform: translateY(0) scale(1); }
+        .pib-contact-menu a {
+            width: 250px; text-decoration: none; color: #fff;
+            padding: 10px 16px; border-radius: 50px;
+            display: flex; align-items: center; gap: 12px;
+            font-size: 14px; font-weight: 600;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: 0.2s ease;
+        }
+        .pib-contact-menu a:hover { transform: translateX(-5px); }
+        .pib-whatsapp { background: #25D366; }
+        .pib-text { background: #3B82F6; }
+        .pib-call { background: #06B6D4; }
+        .pib-email { background: #DC2626; }
+        .pib-messenger { background: #0084FF; }
+        .pib-instagram { background: linear-gradient(45deg, #F58529, #DD2A7B, #8134AF, #515BD4); }
+        .pib-map { background: #1E7E34; }
+        .pib-menu-icon-box {
+            width: 28px; height: 28px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            background: rgba(255,255,255,0.2);
+        }
+        .pib-menu-icon-box svg { width: 16px; height: 16px; fill: #fff; }
+        .pib-contact-toggle {
+            width: 90px; height: 90px; cursor: pointer;
+            transition: all 0.2s ease; background: transparent; border: none;
+            display: flex; align-items: center; justify-content: center;
+            filter: drop-shadow(0 4px 10px rgba(0,0,0,0.25));
+        }
+        .pib-contact-toggle:hover { transform: scale(1.05); }
+        .chat-button-img { width: 100%; height: 100%; object-fit: contain; }
+        
+        @media (min-width: 768px) {
+            body, p, li { font-size: 18px; line-height: 1.6; }
+            .lead { font-size: 20px; line-height: 1.6; }
+            h1 { font-size: 56px; }
+            h2 { font-size: 42px; }
+            h3 { font-size: 32px; }
+        }
+        @media (min-width: 992px) {
+            .lead { font-size: 22px; line-height: 1.6; }
+            .footer-2 ul li a, .footer-dropdown-toggle span { font-size: 14px; }
+        }
+        @media (max-width: 768px) {
+            h1 { font-size: 32px; }
+            h2 { font-size: 28px; }
+            .lead { font-size: 18px; }
+            body, p, li { font-size: 16px; }
+            section { padding: 30px 0; }
+            .bg-secondary { padding: 30px 0; }
+            .recuvery-hero { min-height: 260px; padding: 40px 16px; }
+            .recuvery-hero p { font-size: 17px; }
+            .recuvery-logo-below-hero { padding: 24px 16px 0; }
+            .recuvery-logo-below-hero img { max-width: 220px; }
+            .btn-recuvery { font-size: 14px; padding: 12px 26px; }
+        }
+        @media (max-width: 480px) {
+            h1 { font-size: 28px; }
+            h2 { font-size: 24px; }
+            h3 { font-size: 24px; }
+            .lead { font-size: 16px; }
+            body, p, li { font-size: 15px; }
+            .recuvery-logo-below-hero img { max-width: 180px; }
+            .recuvery-logo-banner { max-width: 280px; }
+            .btn-recuvery { font-size: 13px; padding: 11px 22px; }
+            .pib-contact-container { bottom: 15px; right: 15px; }
+            .pib-contact-menu a { width: 220px; font-size: 12px; padding: 8px 14px; }
+            .pib-contact-toggle { width: 75px; height: 75px; }
+            .pib-contact-menu { bottom: 90px; }
+        }
+        @media (max-width: 640px) {
+            .header-three-column { padding: 8px 10px; gap: 6px; min-height: 50px; }
+            .brand-text-header { font-size: 11px; max-width: 130px; white-space: normal; text-align: center; }
+            .header-center img { max-height: 28px; }
+            .btn-apply-header, .btn-espanol-header { padding: 4px 8px !important; font-size: 9px; }
+        }
+        @media (max-width: 480px) {
+            .brand-text-header { font-size: 9px; max-width: 100px; }
+            .header-center img { max-height: 24px; }
+            .btn-apply-header, .btn-espanol-header { padding: 3px 6px !important; font-size: 8px; }
+        }
+    </style>
+</head>
+
+<body class="scroll-assist">
+
+    <div class="nav-container">
+        <nav class="bg-dark">
+            <div class="nav-bar header-three-column">
+                <div class="header-left">
+                    <div class="module widget-handle mobile-toggle" aria-label="Toggle navigation menu">
+                        <i class="ti-menu"></i>
+                    </div>
+                </div>
+                <div class="header-center">
+                    <a href="index.html" class="logo-link" aria-label="Professional Institute of Beauty Home">
+                        <img class="image-xs" alt="Professional Institute of Beauty Logo" src="img/logo.png" style="max-height: 40px; width: auto;">
+                    </a>
+                    <span class="brand-text-header">Professional Institute of Beauty</span>
+                </div>
+                <div class="header-right">
+                    <a href="apply.html" class="btn-apply-header" aria-label="Apply Now">📝 APPLY NOW</a>
+                    <a href="#" class="btn-espanol-header" onclick="goToSpanish()" aria-label="Ver en Español">ESPAÑOL</a>
+                </div>
+            </div>
+            
+            <div class="nav-menu-container" id="navMenu" style="display: none;">
+                <ul class="nav-menu">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about-us.html">ABOUT US</a></li>
+                    <li><a href="contact-us.html">CONTACT US</a></li>
+                    <li><a href="coupons.html">COUPONS &amp; SERVICES</a></li>
+                    <li><a href="calendar.html">CALENDAR</a></li>
+                    <li class="has-dropdown">
+                        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">COURSES ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="courses.html">Courses</a></li>
+                            <li><a href="cosmetology.html">Cosmetology</a></li>
+                            <li><a href="nail-care.html">Nail Care</a></li>
+                            <li><a href="cosmetology-instructor.html">Cosmetology Instructor</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="catalog.html">CATALOG</a></li>
+                    <li class="has-dropdown">
+                        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">PiB STUDENT RESOURCES ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="student-resources.html">PiB Student Resources</a></li>
+                            <li><a href="https://miladycima.com/log_in" target="_blank">Milady / CIMA / Cypher Login</a></li>
+                            <li><a href="https://portal.rgmsms.com/portal.html?schkey=010#&ui-state=dialog" target="_blank">PiB Student Portal</a></li>
+                            <li><a href="https://pib.mytgweb.com/login" target="_blank">PiB Tester Final Exams</a></li>
+                            <li><a href="https://linktr.ee/piboperations" target="_blank">Chapters 025, 026</a></li>
+                            <li><a href="events.html">PiB Extra Credit Hour Events</a></li>
+                            <li><a href="https://us02web.zoom.us/j/8183142747" target="_blank">GED Zoom Miss Gladys Rendon</a></li>
+                            <li><a href="calendar.html">PiB Calendar</a></li>
+                            <li><a href="https://remind.com/join/pib91731" target="_blank">PiB Remind School Communications</a></li>
+                            <li><a href="https://linktr.ee/pibbb" target="_blank">PiB Bulletin Board</a></li>
+                            <li><a href="https://www.surveymonkey.com/r/PK8BY5Q" target="_blank">PiB Monthly Payments</a></li>
+                            <li><a href="pib-dollars.html">PiB Dollars</a></li>
+                            <li><a href="security.pdf" target="_blank">PiB Annual Security Report</a></li>
+                            <li><a href="graduates.html">Graduates Directory</a></li>
+                            <li><a href="jobs.html">Employment Opportunities</a></li>
+                            <li><a href="sale.html">Businesses for Sale</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">BPPE DISCLOSURES ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="reports/bppefactsheet.pdf" target="_blank">Performance Fact Sheet</a></li>
+                            <li><a href="reports/bppereport.pdf" target="_blank">Annual Report</a></li>
+                            <li><a href="catalog.html" target="_blank">Catalog</a></li>
+                            <li><a href="https://www.bppe.ca.gov" target="_blank">BPPE Portal</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">GAINFUL EMPLOYMENT ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="cosmetology-ge.html">Cosmetology - Gainful Employment</a></li>
+                            <li><a href="nail-care-ge.html">Nail Care - Gainful Employment</a></li>
+                            <li><a href="cosmetology-instructor-ge.html">Cosmetology Instructor - Gainful Employment</a></li>
+                        </ul>
+                    </li>
+                    <li class="has-dropdown">
+                        <a href="#" class="dropdown-toggle" aria-haspopup="true" aria-expanded="false">ACCREDITATION &amp; RESOURCES ▼</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="https://www.ed.gov" target="_blank">U.S. Department of Education</a></li>
+                            <li><a href="https://www.barbercosmo.ca.gov" target="_blank">CA Board of Barbering and Cosmetology</a></li>
+                            <li><a href="https://www.bppe.ca.gov" target="_blank">California BPPE</a></li>
+                            <li><a href="https://www.naccas.org" target="_blank">NACCAS</a></li>
+                            <li><a href="https://studentaid.gov/h/apply-for-aid/fafsa" target="_blank">FAFSA</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="calculator.html">NET PRICE CALCULATOR</a></li>
+                    <li><a href="student-rights.html">STUDENT RIGHTS</a></li>
+                    <li><a href="recuvery.html">RECUVERY COLLECTIONS</a></li>
+                    <li class="dropdown-apply-item"><a href="apply.html" class="dropdown-apply-link">📝 APPLY</a></li>
+                    <li class="dropdown-espanol-item"><a href="recuvery-spanish.html" class="dropdown-espanol-link">🌎 ESPAÑOL</a></li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+
+    <div class="main-container">
+        <main>
+
+        <!-- HERO -->
+        <section class="recuvery-hero">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-10 col-md-offset-1">
+                        <h1>Collections &amp; Payment Assistance</h1>
+                        <p class="lead">Professional Institute of Beauty has partnered with Recuvery</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- RECUVERY LOGO BELOW HERO (CLICKABLE) + BUTTON -->
+        <div class="recuvery-logo-below-hero">
+            <a href="https://www.recuvery.com" target="_blank" rel="noopener" class="recuvery-logo-link" aria-label="Visit Recuvery's website">
+                <img src="img/recuvery.png" alt="Recuvery - AI-Powered Collections Platform">
+            </a>
+            <div>
+                <a href="https://www.recuvery.com" target="_blank" rel="noopener" class="btn-recuvery">
+                    <i class="ti-world"></i> Visit Recuvery
+                </a>
+            </div>
+        </div>
+
+        <!-- INTRO -->
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-10 col-sm-offset-1">
+                        <p class="lead">At Professional Institute of Beauty (PiB), we understand that managing an overdue account can be challenging. To help provide a convenient and efficient way to manage outstanding balances, PiB has partnered with <strong>Recuvery</strong>, our official collections partner.</p>
+                        <p><strong>Recuvery</strong> is an AI-led collections platform that helps businesses manage overdue accounts through intelligent account prioritization, timely communication, and flexible repayment options.</p>
+                        <p>Through Recuvery, eligible accounts may receive collection communications and access convenient payment and repayment options.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT RECUVERY -->
+        <section class="bg-secondary">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12 text-center">
+                        <h2>Let's Recover What's Owed</h2>
+                        <p style="max-width: 800px; margin: 0 auto 40px; text-align: center;">Recuvery helps centralize collection activity and communication, making it easier to manage outstanding balances and available repayment options.</p>
+                        <p style="max-width: 800px; margin: 0 auto 40px; text-align: center;">If you have received a communication from Recuvery regarding an outstanding PiB account, please contact Recuvery directly for assistance:</p>
+                    </div>
+                </div>
+                <div class="row">
+                    <!-- EMAIL CARD - ICON AND TEXT HYPERLINKED -->
+                    <div class="col-md-5 col-md-offset-1 col-sm-6">
+                        <div class="recuvery-contact-card">
+                            <a class="rc-icon-link" href="mailto:billing@recuvery.com" aria-label="Email Recuvery at billing@recuvery.com">
+                                <span class="rc-icon"><i class="ti-email"></i></span>
+                            </a>
+                            <h4>Email Recuvery</h4>
+                            <a class="rc-value-link" href="mailto:billing@recuvery.com">billing@recuvery.com</a>
+                        </div>
+                    </div>
+                    <!-- PHONE CARD - ICON AND TEXT HYPERLINKED -->
+                    <div class="col-md-5 col-sm-6">
+                        <div class="recuvery-contact-card">
+                            <a class="rc-icon-link" href="tel:+18339047001" aria-label="Call Recuvery at (833) 904-7001">
+                                <span class="rc-icon"><i class="ti-mobile"></i></span>
+                            </a>
+                            <h4>Call Recuvery</h4>
+                            <a class="rc-value-link" href="tel:+18339047001">(833) 904-7001</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-10 col-sm-offset-1">
+                        <div class="recuvery-note">
+                            <p>If you have questions about a balance or collection communication, please contact Recuvery using the information above.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- OFFICIAL PARTNER BADGE (CLICKABLE LOGO + BUTTON) -->
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12 text-center">
+                        <h3>Official Collections Partner</h3>
+                        <div style="margin-top: 20px;">
+                            <a href="https://www.recuvery.com" target="_blank" rel="noopener" class="recuvery-logo-banner-link" aria-label="Visit Recuvery's website">
+                                <img src="img/recuvery.png" alt="Recuvery - AI-Powered Collections Platform - Official Collections Partner of PiB" class="recuvery-logo-banner">
+                            </a>
+                        </div>
+                        <div>
+                            <a href="https://www.recuvery.com" target="_blank" rel="noopener" class="btn-recuvery">
+                                <i class="ti-world"></i> Visit Recuvery
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PIB CONTACT -->
+        <section class="bg-secondary">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div class="recuvery-pib-block">
+                            <h4>Professional Institute of Beauty</h4>
+                            <p>10801 Main Street<br>El Monte, CA 91731</p>
+                            <p>
+                                <a href="tel:+16264439404">📞 (626) 443-9404 — Call or Text</a>
+                            </p>
+                            <p>
+                                <a href="mailto:pib@pib.edu">✉️ pib@pib.edu</a>
+                            </p>
+                            <p style="margin-top: 20px;">
+                                <a class="btn btn-lg" href="contact-us.html" style="background:#b83b5e; color:white; padding:12px 28px; border-radius:50px;">Contact PiB</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer-2 bg-dark pt96 pt-xs-40">
+            <div class="container">
+                <div class="row mb64 mb-xs-24">
+                    <div class="col-sm-12 text-center">
+                        <a href="index.html" aria-label="Professional Institute of Beauty Home">
+                            <img alt="Professional Institute of Beauty Logo" class="image-md" src="img/logo.png">
+                        </a>
+                        <div style="margin-top: 15px;">
+                            <img alt="USA Flag" src="https://flagcdn.com/w80/us.png" style="height: 30px; width: auto; border-radius: 4px;">
+                        </div>
+                    </div>
+                </div>
+                <div class="row mb64 mb-xs-24">
+                    <!-- COLUMN 1: MAIN NAVIGATION -->
+                    <div class="col-md-4 col-sm-4">
+                        <h5>Navigation</h5>
+                        <ul>
+                            <li><a href="index.html">HOME</a></li>
+                            <li><a href="about-us.html">ABOUT US</a></li>
+                            <li><a href="contact-us.html">CONTACT US</a></li>
+                            <li><a href="coupons.html">COUPONS &amp; SERVICES</a></li>
+                            <li><a href="calendar.html">CALENDAR</a></li>
+                            <li class="footer-dropdown">
+                                <div class="footer-dropdown-toggle" onclick="toggleFooterDropdown(this)">
+                                    <span>COURSES</span>
+                                    <i class="ti-angle-down"></i>
+                                </div>
+                                <ul class="footer-dropdown-menu">
+                                    <li><a href="courses.html">Courses</a></li>
+                                    <li><a href="cosmetology.html">Cosmetology</a></li>
+                                    <li><a href="nail-care.html">Nail Care</a></li>
+                                    <li><a href="cosmetology-instructor.html">Cosmetology Instructor</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="catalog.html">CATALOG</a></li>
+                            <li class="footer-dropdown">
+                                <div class="footer-dropdown-toggle" onclick="toggleFooterDropdown(this)">
+                                    <span>PiB STUDENT RESOURCES</span>
+                                    <i class="ti-angle-down"></i>
+                                </div>
+                                <ul class="footer-dropdown-menu">
+                                    <li><a href="student-resources.html">PiB Student Resources</a></li>
+                                    <li><a href="https://miladycima.com/log_in" target="_blank">Milady / CIMA / Cypher Login</a></li>
+                                    <li><a href="https://portal.rgmsms.com/portal.html?schkey=010#&ui-state=dialog" target="_blank">PiB Student Portal</a></li>
+                                    <li><a href="https://pib.mytgweb.com/login" target="_blank">PiB Tester Final Exams</a></li>
+                                    <li><a href="https://linktr.ee/piboperations" target="_blank">Chapters 025, 026</a></li>
+                                    <li><a href="events.html">PiB Extra Credit Hour Events</a></li>
+                                    <li><a href="https://us02web.zoom.us/j/8183142747" target="_blank">GED Zoom Miss Gladys Rendon</a></li>
+                                    <li><a href="calendar.html">PiB Calendar</a></li>
+                                    <li><a href="https://remind.com/join/pib91731" target="_blank">PiB Remind School Communications</a></li>
+                                    <li><a href="https://linktr.ee/pibbb" target="_blank">PiB Bulletin Board</a></li>
+                                    <li><a href="https://www.surveymonkey.com/r/PK8BY5Q" target="_blank">PiB Monthly Payments</a></li>
+                                    <li><a href="pib-dollars.html">PiB Dollars</a></li>
+                                    <li><a href="security.pdf" target="_blank">PiB Annual Security Report</a></li>
+                                    <li><a href="graduates.html">Graduates Directory</a></li>
+                                    <li><a href="jobs.html">Employment Opportunities</a></li>
+                                    <li><a href="sale.html">Businesses for Sale</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="calculator.html">NET PRICE CALCULATOR</a></li>
+                            <li><a href="student-rights.html">STUDENT RIGHTS</a></li>
+                            <li class="footer-dropdown">
+                                <div class="footer-dropdown-toggle" onclick="toggleFooterDropdown(this)">
+                                    <span>GAINFUL EMPLOYMENT</span>
+                                    <i class="ti-angle-down"></i>
+                                </div>
+                                <ul class="footer-dropdown-menu">
+                                    <li><a href="cosmetology-ge.html">Cosmetology - Gainful Employment</a></li>
+                                    <li><a href="nail-care-ge.html">Nail Care - Gainful Employment</a></li>
+                                    <li><a href="cosmetology-instructor-ge.html">Cosmetology Instructor - Gainful Employment</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="recuvery.html">RECUVERY COLLECTIONS</a></li>
+                            <li><a href="apply.html">📝 APPLY</a></li>
+                            <li><a href="recuvery-spanish.html">🌎 ESPAÑOL</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- COLUMN 2: INFORMATION -->
+                    <div class="col-md-4 col-sm-4">
+                        <h5>Information</h5>
+                        
+                        <!-- BPPE DISCLOSURES DROPDOWN -->
+                        <div class="footer-dropdown">
+                            <div class="footer-dropdown-toggle" onclick="toggleFooterDropdown(this)">
+                                <span>BPPE DISCLOSURES</span>
+                                <i class="ti-angle-down"></i>
+                            </div>
+                            <ul class="footer-dropdown-menu">
+                                <li><a href="reports/bppefactsheet.pdf" target="_blank">Performance Fact Sheet</a></li>
+                                <li><a href="reports/bppereport.pdf" target="_blank">Annual Report</a></li>
+                                <li><a href="catalog.html" target="_blank">Catalog</a></li>
+                                <li><a href="https://www.bppe.ca.gov" target="_blank">BPPE Portal</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- ACCREDITATION & RESOURCES DROPDOWN -->
+                        <div class="footer-dropdown">
+                            <div class="footer-dropdown-toggle" onclick="toggleFooterDropdown(this)">
+                                <span>ACCREDITATION &amp; RESOURCES</span>
+                                <i class="ti-angle-down"></i>
+                            </div>
+                            <ul class="footer-dropdown-menu">
+                                <li><a href="https://www.ed.gov" target="_blank">U.S. Department of Education</a></li>
+                                <li><a href="https://www.barbercosmo.ca.gov" target="_blank">CA Board of Barbering and Cosmetology</a></li>
+                                <li><a href="https://www.bppe.ca.gov" target="_blank">California BPPE</a></li>
+                                <li><a href="https://www.naccas.org" target="_blank">NACCAS</a></li>
+                                <li><a href="https://studentaid.gov/h/apply-for-aid/fafsa" target="_blank">FAFSA</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- COLUMN 3: CONTACT -->
+                    <div class="col-md-4 col-sm-4">
+                        <h5>Contact Us</h5>
+                        <p style="margin-bottom: 5px; line-height: 1.4;">
+                            <a href="https://maps.google.com/?q=10801+Main+Street+El+Monte+CA+91731" target="_blank" class="footer-address-link" aria-label="Get directions to 10801 Main Street">
+                                <i class="ti-location-pin" style="margin-right:8px; color:#34A853;"></i> 10801 Main Street
+                            </a>
+                        </p>
+                        <p style="margin-bottom: 20px; line-height: 1.4;">
+                            <a href="https://maps.google.com/?q=10801+Main+Street+El+Monte+CA+91731" target="_blank" class="footer-address-link" aria-label="Get directions to El Monte, CA 91731">
+                                El Monte, CA 91731
+                            </a>
+                        </p>
+                        <p style="margin-bottom: 10px;">
+                            <a href="tel:+16264439404" style="color:#fff; text-decoration:none;" aria-label="Call or text us at 626-443-9404">
+                                <i class="ti-mobile" style="margin-right:8px; color:#25D366;"></i> Tap to Call or Text | (626) 443-9404
+                            </a>
+                        </p>
+                        <p>
+                            <a href="mailto:pib@pib.edu" style="color:#fff; text-decoration:none;" aria-label="Email us at pib@pib.edu">
+                                <i class="ti-email" style="margin-right:8px; color:#3B82F6;"></i> Tap to Email Us | pib@pib.edu
+                            </a>
+                        </p>
+                        <p style="margin-top:15px;">
+                            <a href="https://maps.google.com/?q=10801+Main+Street+El+Monte+CA+91731" target="_blank" style="display:inline-block; background:#1E7E34; color:white; padding:8px 20px; border-radius:50px; font-size:13px; font-weight:600; text-decoration:none;" aria-label="Get directions to our school">
+                                <i class="ti-location-pin" style="margin-right:8px;"></i> Get Directions
+                            </a>
+                        </p>
+                        <p style="margin-top:15px;">Follow Us</p>
+                        <ul class="list-inline social-list" style="display:flex; gap:20px;">
+                            <li><a href="https://www.facebook.com/pibschool/" target="_blank" aria-label="Visit our Facebook page"><i class="ti-facebook" style="font-size:36px; color:#1877F2;"></i></a></li>
+                            <li><a href="https://www.instagram.com/pib91731/" target="_blank" aria-label="Visit our Instagram profile"><i class="ti-instagram" style="font-size:36px; background:linear-gradient(45deg,#F58529,#DD2A7B,#8134AF,#515BD4); -webkit-background-clip:text; background-clip:text; color:transparent;"></i></a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="row fade-half">
+                    <div class="col-sm-12 text-center">
+                        <span>© Copyright 2026 Professional Institute of Beauty — All Rights Reserved</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/flexslider.min.js"></script>
+    <script src="js/parallax.js"></script>
+    <script src="js/scripts.js"></script>
+
+    <script>
+    // ===== LANGUAGE SWITCHER =====
+    function goToSpanish() {
+        const pageMap = {
+            'index.html': 'inicio.html',
+            'about-us.html': 'sobre-nosotros.html',
+            'contact-us.html': 'contactenos.html',
+            'courses.html': 'cursos.html',
+            'cosmetology.html': 'cosmetologia.html',
+            'nail-care.html': 'cuidado-de-unas.html',
+            'cosmetology-instructor.html': 'instructor-cosmetologia.html',
+            'calendar.html': 'calendario.html',
+            'tuition.html': 'costos.html',
+            'student-resources.html': 'recursos-estudiantiles.html',
+            'student-rights.html': 'derechos.html',
+            'exam.html': 'examen.html',
+            'calculator.html': 'calculator.html',
+            'apply.html': 'aplicar.html',
+            'coupons.html': 'cupones.html',
+            'jobs.html': 'jobs.html',
+            'sale.html': 'sale.html',
+            'events.html': 'eventos.html',
+            'recuvery.html': 'recuvery-spanish.html'
+        };
+        
+        const currentPage = window.location.pathname.split('/').pop();
+        const spanishPage = pageMap[currentPage] || 'inicio.html';
+        window.location.href = spanishPage;
+    }
+
+    function toggleFooterDropdown(element) {
+        const parent = element.parentElement;
+        parent.classList.toggle("active");
+    }
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        const navMenu = document.getElementById('navMenu');
+        
+        if (mobileToggle && navMenu) {
+            mobileToggle.addEventListener('click', function(e) {
+                e.stopPropagation();
+                navMenu.style.display = navMenu.style.display === 'none' ? 'block' : 'none';
+            });
+        }
+        
+        const dropdownToggles = document.querySelectorAll('.dropdown-toggle');
+        dropdownToggles.forEach(function(toggle) {
+            toggle.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                const parentLi = this.parentElement;
+                document.querySelectorAll('.nav-menu .has-dropdown').forEach(d => { 
+                    if (d !== parentLi) d.classList.remove('open'); 
+                });
+                parentLi.classList.toggle('open');
+            });
+        });
+    });
+    
+    window.addEventListener('scroll', function() {
+        const navMenu = document.getElementById('navMenu');
+        if (navMenu && navMenu.style.display === 'block') {
+            navMenu.style.display = 'none';
+            document.querySelectorAll('.nav-menu .has-dropdown').forEach(d => d.classList.remove('open'));
+        }
+    });
+    
+    document.addEventListener('click', function(e) {
+        const navMenu = document.getElementById('navMenu');
+        const mobileToggle = document.querySelector('.mobile-toggle');
+        if (navMenu && mobileToggle && !mobileToggle.contains(e.target) && !navMenu.contains(e.target)) {
+            navMenu.style.display = 'none';
+            document.querySelectorAll('.nav-menu .has-dropdown').forEach(d => d.classList.remove('open'));
+        }
+    });
+    </script>
+
+    <!-- FLOATING CONTACT MENU -->
+    <div class="pib-overlay" id="pibOverlay"></div>
+    <div class="pib-contact-container">
+        <div class="pib-contact-menu" id="pibContactMenu">
+            <a class="pib-whatsapp" href="https://wa.me/16264439404" target="_blank" aria-label="Contact us on WhatsApp">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.455 5.703 1.457h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                </div>
+                WhatsApp
+            </a>
+            <a class="pib-text" href="sms:+16264439404?body=Hi%20I%20want%20information" aria-label="Send us a text message">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zM9 11H7V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/></svg>
+                </div>
+                Text
+            </a>
+            <a class="pib-call" href="tel:+16264439404" aria-label="Call us">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M20.01 15.38c-1.23 0-2.42-.2-3.53-.56a.977.977 0 00-1.01.24l-2.2 2.2a15.045 15.045 0 01-6.59-6.59l2.2-2.21c.27-.26.35-.65.24-1A11.36 11.36 0 018.5 4c0-.55-.45-1-1-1H4.01c-.55 0-1 .45-1 1 0 9.39 7.61 17 17 17 .55 0 1-.45 1-1v-3.59c0-.55-.45-1-1-1z"/></svg>
+                </div>
+                Call
+            </a>
+            <a class="pib-email" href="mailto:pib@pib.edu" aria-label="Send us an email">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+                Email
+            </a>
+            <a class="pib-messenger" href="https://m.me/pibschool" target="_blank" aria-label="Message us on Facebook Messenger">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.9 1.19 5.43 3.13 7.15.16.15.26.36.26.58l-.02 1.9c-.02.53.52.93 1 .7l2.11-.94c.19-.09.41-.09.6-.03.93.25 1.91.39 2.92.39 5.64 0 10-4.13 10-9.7C22 6.13 17.64 2 12 2zm1.25 12.31l-2.12-2.27-4.14 2.27 4.55-4.84 2.16 2.27 4.1-2.27-4.55 4.84z"/></svg>
+                </div>
+                Facebook Messenger
+            </a>
+            <a class="pib-instagram" href="https://ig.me/m/pib91731" target="_blank" aria-label="Direct message us on Instagram">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                </div>
+                Instagram / DM
+            </a>
+            <a class="pib-map" href="https://maps.google.com/?q=Professional+Institute+of+Beauty+El+Monte" target="_blank" aria-label="Get directions to our school">
+                <div class="pib-menu-icon-box">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                </div>
+                Directions
+            </a>
+        </div>
+        <div class="pib-contact-toggle" id="pibToggle" onclick="toggleMenu()" aria-label="Open contact menu">
+            <img src="img/chat.png" alt="Chat with us" class="chat-button-img">
+        </div>
+    </div>
+
+    <script>
+    function toggleMenu(){
+        const menu = document.getElementById("pibContactMenu");
+        const toggle = document.getElementById("pibToggle");
+        const overlay = document.getElementById("pibOverlay");
+        const isOpen = menu.classList.toggle("open");
+        toggle.classList.toggle("open");
+        overlay.classList.toggle("active");
+        toggle.setAttribute("aria-expanded", isOpen);
+        menu.setAttribute("aria-hidden", isOpen ? "false" : "true");
+    }
+    document.getElementById("pibOverlay").addEventListener("click", toggleMenu);
+    </script>
+</body>
+
+</html>
